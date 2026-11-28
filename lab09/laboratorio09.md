@@ -315,7 +315,7 @@ Completa la siguiente tabla con los resultados obtenidos en tu ejecución:
 
 ---
 
-## 5. Rúbrica de Calificación Analítica (Escala Vigesimal 0 - 20)
+## 5. Rúbrica de Calificación Analítica
 
 | Criterio Evaluado | Desempeño Excelente (4 pts) | Desempeño Bueno (3 pts) | En Desarrollo (2 pts) | No Aceptable (0 pts) |
 | :--- | :--- | :--- | :--- | :--- |
